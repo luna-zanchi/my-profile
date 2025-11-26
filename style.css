@@ -74,16 +74,31 @@ body {
   padding: 0 20px;
 }
 
+/* ===== SOCIAL ICONS ===== */
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 10px;
+  text-align: center; /* centre les icônes */
+}
+
+.list-inline li {
+  display: inline-block;
+  margin: 0 10px; /* espace entre les icônes */
+}
+
 .social-icon {
-  width: 40px;
-  height: 40px;
+  width: 60px;   /* taille fixe pour toutes les icônes */
+  height: 60px;  /* carré parfait */
+  object-fit: contain; /* pour garder les proportions */
   vertical-align: middle;
   transition: transform 0.2s ease;
 }
 
 .social-icon:hover {
-  transform: scale(1.2);
+  transform: scale(1.1); /* léger effet au survol */
 }
+
 
 /* ===== HEADERS ===== */
 h1 {
